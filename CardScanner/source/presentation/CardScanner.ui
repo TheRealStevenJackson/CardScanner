@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UI version="4.0" >
+ <class>CardScannerClass</class>
+ <widget class="QMainWindow" name="CardScannerClass" >
+  <property name="objectName" >
+   <string notr="true">CardScannerClass</string>
+  </property>
+  <property name="geometry" >
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle" >
+   <string>CardScanner</string>
+  </property>
+  <widget class="QMenuBar" name="menuBar" />
+  <widget class="QToolBar" name="mainToolBar" />
+  <widget class="QWidget" name="centralWidget" >
+   <layout class="QHBoxLayout" name="centralLayout" >
+    <item>
+     <widget class="QSplitter" name="mainSplitter" >
+      <property name="orientation" >
+       <enum>Qt::Horizontal</enum>
+      </property>
+      <widget class="QWidget" name="cameraSide" >
+       <layout class="QVBoxLayout" name="cameraSideLayout" >
+        <item>
+         <layout class="QHBoxLayout" name="cameraSelectLayout" >
+          <item>
+           <widget class="QLabel" name="cameraLabel" >
+            <property name="text" >
+             <string>Camera:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="cameraComboBox" >
+            <property name="minimumSize" >
+             <size>
+              <width>200</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="placeholderText" >
+             <string>Select camera...</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QFrame" name="cameraPanel" >
+          <property name="frameShape" >
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow" >
+           <enum>QFrame::Sunken</enum>
+          </property>
+          <property name="minimumSize" >
+           <size>
+            <width>320</width>
+            <height>240</height>
+           </size>
+          </property>
+          <layout class="QVBoxLayout" name="cameraLayout" >
+           <item>
+            <widget class="QLabel" name="cameraPlaceholder" >
+             <property name="text" >
+              <string>Camera / input stream</string>
+             </property>
+             <property name="alignment" >
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QListWidget" name="scannedItemsList" >
+       <property name="minimumSize" >
+        <size>
+         <width>200</width>
+         <height>0</height>
+        </size>
+       </property>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusBar" />
+ </widget>
+ <layoutDefault spacing="6" margin="11" />
+ <pixmapfunction></pixmapfunction>
+ <resources>
+   <include location="CardScanner.qrc"/>
+ </resources>
+ <connections/>
+</UI>
